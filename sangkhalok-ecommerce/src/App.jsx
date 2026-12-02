@@ -4,101 +4,221 @@ import './App.css'
 const PRODUCTS = [
   {
     id: 1,
-    name: "Sukhothai Twin Fish Bowl",
-    category: "Celadon Tableware",
-    description: "A masterfully crafted celadon bowl featuring the traditional twin fish underglaze motif, symbolizing abundance and prosperity.",
-    fullDescription: "Hand-thrown by master artisans in Si Satchanalai, this signature bowl revives the 14th-century Sukhothai stoneware tradition. The twin fish motif is hand-painted with natural iron-oxide slip before being coated in a translucent wood-ash celadon glaze and fired at 1,280°C, producing its characteristic crackle texture and jade-green depth.",
+    name: "ชามสังคโลกลายปลาคู่สุโขทัย",
+    category: "ภาชนะเซลาดอน",
+    description: "ชามเคลือบเซลาดอนงานฝีมือประณีต โดดเด่นด้วยลายปลาคู่ใต้เคลือบตามแบบฉบับสุโขทัย สัญลักษณ์แห่งความอุดมสมบูรณ์และความเจริญรุ่งเรือง",
+    fullDescription: "ปั้นขึ้นรูปด้วยมือโดยช่างฝีมือชั้นครูแห่งศรีสัชนาลัย สืบสานภูมิปัญญาเครื่องปั้นดินเผาเนื้อแกร่งสมัยสุโขทัยในพุทธศตวรรษที่ 19 วาดลายปลาคู่ด้วยสีน้ำดินแร่เหล็กธรรมชาติก่อนเคลือบด้วยน้ำเคลือบขี้เถ้าไม้โปร่งแสง และเผาที่อุณหภูมิ 1,280°C จนเกิดลวดลายรานอันเป็นเอกลักษณ์และสีเขียวหยกอันลุ่มลึก",
     price: 3500,
     image: "/sangkhalok_bowl_1779114178357.png",
     specs: {
-      dimensions: "Ø 22 cm × H 8.5 cm",
-      material: "High-fired Sukhothai Stoneware & Wood-Ash Celadon Glaze",
-      origin: "Si Satchanalai, Sukhothai",
-      craftsmanship: "100% Hand-thrown & Hand-painted Underglaze"
+      dimensions: "เส้นผ่านศูนย์กลาง 22 ซม. × สูง 8.5 ซม.",
+      material: "ดินเผาเนื้อแกร่งสุโขทัยและเคลือบเซลาดอนขี้เถ้าไม้",
+      origin: "ศรีสัชนาลัย สุโขทัย",
+      craftsmanship: "ปั้นมือ 100% และเขียนลายใต้เคลือบด้วยมือ"
     },
     initialComments: [
       {
         id: 101,
         author: "คุณพิมพ์ชนก ว.",
         rating: 5,
-        date: "12 Oct 2026",
+        date: "12 ต.ค. 2569",
         text: "งานจริงสวยกว่าในรูปมากค่ะ เคลือบเซลาดอนเงางาม ลายปลาคู่คมชัด วางประดับโต๊ะอาหารแล้วดูหรูมาก แพ็กของมาแน่นหนาปลอดภัยดีมากค่ะ"
       },
       {
         id: 102,
-        author: "Alexander M.",
+        author: "คุณวรเมธ ก.",
         rating: 5,
-        date: "5 Oct 2026",
-        text: "Incredible craftsmanship. The crackle glaze catches the light beautifully and feels genuinely historic. Worth every baht."
+        date: "5 ต.ค. 2569",
+        text: "งานฝีมือประณีตมากครับ ลายรานบนผิวเคลือบเล่นแสงสวยมาก ให้ความรู้สึกถึงคุณค่าทางประวัติศาสตร์ คุ้มค่าทุกบาทจริงๆ"
       },
       {
         id: 103,
         author: "คุณณัฐพงศ์ ส.",
         rating: 4,
-        date: "28 Sep 2026",
+        date: "28 ก.ย. 2569",
         text: "เนื้อดินเผาหนาและมีน้ำหนักดีมาก ซื้อเป็นของขวัญให้ผู้ใหญ่ ท่านชอบมากครับ"
       }
     ]
   },
   {
     id: 2,
-    name: "Royal Celadon Vase",
-    category: "Decorative Art Piece",
-    description: "An elegant, tall vase with intricate floral carvings. The deep celadon glaze perfectly captures the light, creating a stunning centerpiece.",
-    fullDescription: "Inspired by royal court vessels of the Sukhothai Kingdom, this tall baluster vase features deeply incised lotus petal and scrolling vine reliefs. As the natural celadon glaze pools into the carved recesses during kiln firing, it creates a luminous three-dimensional shading effect that shifts with the ambient light of your room.",
+    name: "แจกันเซลาดอนทรงสูงลายกลีบบัว",
+    category: "ของแต่งบ้านและงานศิลป์",
+    description: "แจกันทรงสูงสง่างามพร้อมลายแกะสลักดอกไม้อันประณีต เคลือบเซลาดอนสีเขียวหยกเล่นแสงได้อย่างงดงาม เหมาะสำหรับวางประดับเป็นจุดเด่นของห้อง",
+    fullDescription: "ได้รับแรงบันดาลใจจากภาชนะในราชสำนักอาณาจักรสุโขทัย แจกันทรงสูงชิ้นนี้แกะสลักลวดลายกลีบบัวและเครือเถาอย่างลึกคม เมื่อเคลือบเซลาดอนธรรมชาติไหลรวมตัวในร่องลายระหว่างการเผา จะเกิดมิติแสงเงาที่เปล่งประกายงดงามตามแสงในห้องของคุณ",
     price: 8900,
     image: "/sangkhalok_vase_1779114369931.png",
     specs: {
-      dimensions: "Ø 16 cm × H 38 cm",
-      material: "Refined River Clay & Jade Celadon Glaze",
-      origin: "Mueang Kao, Sukhothai",
-      craftsmanship: "Hand-carved Lotus Relief & Reduction Kiln Fired"
+      dimensions: "เส้นผ่านศูนย์กลาง 16 ซม. × สูง 38 ซม.",
+      material: "ดินแม่น้ำเนื้อละเอียดและเคลือบเซลาดอนสีเขียวหยก",
+      origin: "เมืองเก่า สุโขทัย",
+      craftsmanship: "แกะสลักลายกลีบบัวนูนด้วยมือและเผาในเตาแบบลดออกซิเจน"
     },
     initialComments: [
       {
         id: 201,
         author: "คุณกัญญาณัฐ พ.",
         rating: 5,
-        date: "15 Oct 2026",
+        date: "15 ต.ค. 2569",
         text: "ลายแกะสลักละเอียดปราณีตมากค่ะ สีเขียวหยกเวลาโดนแสงไฟในห้องรับแขกคือสวยสะกดตาจริงๆ คุ้มค่ามากค่ะ"
       },
       {
         id: 202,
         author: "คุณธนกฤต ร.",
         rating: 5,
-        date: "2 Oct 2026",
+        date: "2 ต.ค. 2569",
         text: "ทรงแจกันสง่างามมาก งานฝีมือระดับพิพิธภัณฑ์เลยครับ ตั้งโชว์ในออฟฟิศมีแต่คนทัก"
       }
     ]
   },
   {
     id: 3,
-    name: "Heritage Ceramic Plate",
-    category: "Collector Display & Dining",
-    description: "A beautifully detailed serving plate with traditional Sukhothai patterns. Ideal for display or adding elegance to fine dining.",
-    fullDescription: "Designed for both collector display and elevated dining, this wide-rimmed heritage charger plate showcases concentric geometric borders framing a hand-brushed central medallion. Each piece undergoes a 36-hour firing and slow cooling cycle, ensuring remarkable durability alongside timeless Sukhothai aesthetics.",
+    name: "จานสังคโลกลายโบราณ",
+    category: "จานสะสมและภาชนะตั้งโต๊ะ",
+    description: "จานเสิร์ฟและจานตั้งโชว์ลวดลายสุโขทัยโบราณอันงดงาม เหมาะสำหรับจัดแสดงเป็นของสะสมหรือเพิ่มความสง่างามให้มื้ออาหารพิเศษ",
+    fullDescription: "ออกแบบมาเพื่อทั้งการตั้งโชว์สะสมและการใช้งานบนโต๊ะอาหารอย่างมีระดับ จานขอบกว้างชิ้นนี้โดดเด่นด้วยลายเรขาคณิตล้อมกรอบลวดลายกลางจานที่เขียนด้วยพู่กันอย่างประณีต ผ่านกระบวนการเผาและพักเตาอย่างช้าๆ นาน 36 ชั่วโมง เพื่อความแข็งแกร่งทนทานควบคู่ความงดงามเหนือกาลเวลา",
     price: 2800,
     image: "/sangkhalok_plate.png",
     specs: {
-      dimensions: "Ø 26 cm × H 4.2 cm",
-      material: "Artisanal Stoneware & Natural Mineral Slip",
-      origin: "Si Satchanalai, Sukhothai",
-      craftsmanship: "Hand-brushed Iron Underglaze"
+      dimensions: "เส้นผ่านศูนย์กลาง 26 ซม. × สูง 4.2 ซม.",
+      material: "ดินเผาเนื้อแกร่งงานช่างฝีมือและสีแร่ธรรมชาติ",
+      origin: "ศรีสัชนาลัย สุโขทัย",
+      craftsmanship: "เขียนลายสีน้ำเหล็กใต้เคลือบด้วยมือ"
     },
     initialComments: [
       {
         id: 301,
         author: "คุณอรอนงค์ จ.",
         rating: 5,
-        date: "14 Oct 2026",
+        date: "14 ต.ค. 2569",
         text: "ขนาดกำลังพอดีเลยค่ะ เอามาใส่ขาตั้งโชว์ในตู้กระจกสวยมาก ลายเส้นมีความคลาสสิกแบบงานปั้นมือแท้ๆ"
       },
       {
         id: 302,
-        author: "Sophia L.",
+        author: "คุณสุภัสสรา ช.",
         rating: 5,
-        date: "29 Sep 2026",
-        text: "Bought two of these plates for our dining table centerpiece. The glaze texture is extraordinary!"
+        date: "29 ก.ย. 2569",
+        text: "สั่งไป 2 ใบสำหรับจัดโต๊ะอาหารที่บ้าน ผิวเคลือบสวยมีมิติมากค่ะ ชอบมาก"
+      }
+    ]
+  },
+  {
+    id: 4,
+    name: "ลายเครือเถาและดอกไม้",
+    category: "เครื่องสังคโลกมีฝาปิด",
+    description: "เป็นเครื่องสังคโลกรูปทรงกลมรี มีฝาปิดทรงโดมและฐานกลม",
+    fullDescription: "เป็นเครื่องสังคโลกรูปทรงกลมรี มีฝาปิดทรงโดมและฐานกลม โดดเด่นด้วยลวดลายเครือเถาและดอกไม้อันอ่อนช้อยที่เขียนด้วยมืออย่างประณีต สะท้อนเอกลักษณ์งานหัตถศิลป์ดั้งเดิมของสุโขทัย เหมาะสำหรับตั้งโชว์ประดับบ้านหรือเก็บสะสม",
+    price: 1500,
+    image: "/1.jpg",
+    specs: {
+      dimensions: "ทรงกลมรี มีฝาปิดทรงโดมและฐานกลม",
+      material: "ดินเผาเนื้อแกร่งสังคโลกและน้ำเคลือบธรรมชาติ",
+      origin: "ศรีสัชนาลัย สุโขทัย",
+      craftsmanship: "ปั้นมือและเขียนลายเครือเถาและดอกไม้ใต้เคลือบ"
+    },
+    initialComments: [
+      {
+        id: 401,
+        author: "คุณศิริพร ม.",
+        rating: 5,
+        date: "20 ต.ค. 2569",
+        text: "ทรงกลมรีพร้อมฝาโดมน่ารักมากค่ะ ลายเครือเถาและดอกไม้เขียนละเอียดชัดเจน วางประดับตู้โชว์แล้วสวยมาก"
+      }
+    ]
+  },
+  {
+    id: 5,
+    name: "ลายก้านไม้เลื้อยและใบไม้",
+    category: "คนโทและแจกันสังคโลก",
+    description: "เป็นเครื่องสังคโลกทรงน้ำเต้าหรือทรงกลมรี คอยาวปากแคบและฐานกลม",
+    fullDescription: "เป็นเครื่องสังคโลกทรงน้ำเต้าหรือทรงกลมรี คอยาวปากแคบและฐานกลม ตกแต่งด้วยลายก้านไม้เลื้อยและใบไม้ที่พลิ้วไหวเป็นธรรมชาติ ถ่ายทอดความงดงามของเครื่องถ้วยสังคโลกโบราณอย่างลงตัว",
+    price: 1500,
+    image: "/2.jpg",
+    specs: {
+      dimensions: "ทรงน้ำเต้า / ทรงกลมรี คอยาว ปากแคบ ฐานกลม",
+      material: "ดินเผาเนื้อแกร่งสังคโลกและน้ำเคลือบธรรมชาติ",
+      origin: "ศรีสัชนาลัย สุโขทัย",
+      craftsmanship: "ปั้นมือและเขียนลายก้านไม้เลื้อยและใบไม้ใต้เคลือบ"
+    },
+    initialComments: [
+      {
+        id: 501,
+        author: "คุณปฐมพงศ์ ล.",
+        rating: 5,
+        date: "22 ต.ค. 2569",
+        text: "รูปทรงน้ำเต้าคอยาวได้สัดส่วนสวยมากครับ ลายก้านไม้เลื้อยดูอ่อนช้อยคลาสสิกมาก"
+      }
+    ]
+  },
+  {
+    id: 6,
+    name: "ลายปลา",
+    category: "คนโทและแจกันสังคโลก",
+    description: "เครื่องสังคโลกทรงน้ำเต้า หรือทรงกลมป้อมคอยาว ปากบานและมีฐานกลม",
+    fullDescription: "เครื่องสังคโลกทรงน้ำเต้า หรือทรงกลมป้อมคอยาว ปากบานและมีฐานกลม โดดเด่นด้วยลวดลายปลาอันเป็นเอกลักษณ์ของเครื่องสังคโลกสุโขทัย สื่อถึงความอุดมสมบูรณ์และความเป็นสิริมงคล",
+    price: 2500,
+    image: "/3.jpg",
+    specs: {
+      dimensions: "ทรงน้ำเต้า / ทรงกลมป้อม คอยาว ปากบาน ฐานกลม",
+      material: "ดินเผาเนื้อแกร่งสังคโลกและน้ำเคลือบธรรมชาติ",
+      origin: "ศรีสัชนาลัย สุโขทัย",
+      craftsmanship: "ปั้นมือและเขียนลายปลาใต้เคลือบ"
+    },
+    initialComments: [
+      {
+        id: 601,
+        author: "คุณชญานิศ บ.",
+        rating: 5,
+        date: "25 ต.ค. 2569",
+        text: "ลายปลาสวยคมชัดมากค่ะ ทรงคอยาวปากบานตั้งโชว์แล้วโดดเด่นสุดๆ"
+      }
+    ]
+  },
+  {
+    id: 7,
+    name: "ลายปลาตัวเดียวมีลายพืชน้ำและลายดอกไม้ประกอบ",
+    category: "หม้อสังคโลกมีฝาปิด",
+    description: "มีรูปทรงหม้อกลมป้อม มีฝาปิดทรงโดมและมีหูจับ 2 ข้าง และฐานกลมเตี้ย",
+    fullDescription: "เครื่องสังคโลกรูปทรงหม้อกลมป้อม มีฝาปิดทรงโดมและมีหูจับ 2 ข้าง พร้อมฐานกลมเตี้ย ประดับลวดลายปลาตัวเดียวเคียงคู่กับลายพืชน้ำและลายดอกไม้ประกอบอย่างวิจิตรบรรจง แสดงถึงความประณีตของช่างฝีมือสุโขทัย",
+    price: 2500,
+    image: "/4.jpg",
+    specs: {
+      dimensions: "ทรงหม้อกลมป้อม ฝาปิดทรงโดม หูจับ 2 ข้าง ฐานกลมเตี้ย",
+      material: "ดินเผาเนื้อแกร่งสังคโลกและน้ำเคลือบธรรมชาติ",
+      origin: "ศรีสัชนาลัย สุโขทัย",
+      craftsmanship: "ปั้นมือและเขียนลายปลา พืชน้ำ และดอกไม้ใต้เคลือบ"
+    },
+    initialComments: [
+      {
+        id: 701,
+        author: "คุณเกรียงไกร น.",
+        rating: 5,
+        date: "27 ต.ค. 2569",
+        text: "รายละเอียดหูจับ 2 ข้างกับฝาทรงโดมทำออกมาได้ประณีตมากครับ ลายปลาและพืชน้ำสวยมีชีวิตชีวา"
+      }
+    ]
+  },
+  {
+    id: 8,
+    name: "จานลายปลาตัวเดียว ที่ประกอบด้วยพืชน้ำ",
+    category: "จานสะสมและภาชนะตั้งโต๊ะ",
+    description: "รูปทรงจานกลมปากกว้าง ก้นแบนและมีลักษณะตื้น",
+    fullDescription: "จานสังคโลกรูปทรงกลมปากกว้าง ก้นแบนและมีลักษณะตื้น โดดเด่นด้วยลวดลายปลาตัวเดียวที่ประกอบด้วยพืชน้ำเขียนลายอย่างประณีต เหมาะสำหรับจัดแสดงเป็นของสะสมหรือใช้ประดับตกแต่งบ้าน",
+    price: 1000,
+    image: "/5.jpg",
+    specs: {
+      dimensions: "จานกลมปากกว้าง ก้นแบน ลักษณะตื้น",
+      material: "ดินเผาเนื้อแกร่งสังคโลกและน้ำเคลือบธรรมชาติ",
+      origin: "ศรีสัชนาลัย สุโขทัย",
+      craftsmanship: "ปั้นมือและเขียนลายปลาและพืชน้ำใต้เคลือบ"
+    },
+    initialComments: [
+      {
+        id: 801,
+        author: "คุณมนัสนันท์ ต.",
+        rating: 5,
+        date: "29 ต.ค. 2569",
+        text: "ราคาน่ารักมากค่ะ งานจริงสวยเกินราคา ลายปลากับพืชน้ำดูคลาสสิกมาก"
       }
     ]
   }
@@ -168,9 +288,9 @@ function App() {
 
     const newEntry = {
       id: Date.now(),
-      author: newCommentAuthor.trim() || 'ผู้เยี่ยมชม (Guest)',
+      author: newCommentAuthor.trim() || 'ผู้เยี่ยมชม',
       rating: newCommentRating,
-      date: 'Just now',
+      date: 'เมื่อสักครู่',
       text: newCommentText.trim()
     };
 
@@ -208,10 +328,10 @@ function App() {
       {/* Navigation */}
       <nav className="glass navbar">
         <div className="logo" onClick={closeProductDetail} style={{ cursor: 'pointer' }}>
-          <h1>SANGKHALOK <span>สุโขทัย</span></h1>
+          <h1>สังคโลก <span>สุโขทัย</span></h1>
         </div>
         <button className="cart-btn" onClick={() => setIsCartOpen(true)}>
-          Cart ({cart.reduce((sum, item) => sum + item.quantity, 0)})
+          ตะกร้า ({cart.reduce((sum, item) => sum + item.quantity, 0)})
         </button>
       </nav>
 
@@ -220,7 +340,7 @@ function App() {
         <main className="product-detail-page fade-in-up">
           <div className="detail-top-bar">
             <button className="back-btn" onClick={closeProductDetail}>
-              ← Back to Collection
+              ← กลับไปหน้ารวมสินค้า
             </button>
           </div>
 
@@ -236,7 +356,7 @@ function App() {
               <div className="detail-rating-row">
                 <span className="stars">{'★'.repeat(Math.round(Number(averageRating)))}</span>
                 <span className="rating-score">{averageRating}</span>
-                <span className="rating-count">({currentComments.length} reviews)</span>
+                <span className="rating-count">({currentComments.length} รีวิว)</span>
               </div>
 
               <div className="detail-price">฿{selectedProduct.price.toLocaleString()}</div>
@@ -244,22 +364,22 @@ function App() {
               <p className="detail-description">{selectedProduct.fullDescription}</p>
 
               <div className="detail-specs">
-                <h4>Craftsmanship & Specifications</h4>
+                <h4>งานฝีมือและข้อมูลจำเพาะ</h4>
                 <div className="specs-grid">
                   <div className="spec-item">
-                    <span className="spec-label">Dimensions</span>
+                    <span className="spec-label">ขนาด / รูปทรง</span>
                     <span className="spec-value">{selectedProduct.specs.dimensions}</span>
                   </div>
                   <div className="spec-item">
-                    <span className="spec-label">Origin</span>
+                    <span className="spec-label">แหล่งผลิต</span>
                     <span className="spec-value">{selectedProduct.specs.origin}</span>
                   </div>
                   <div className="spec-item">
-                    <span className="spec-label">Material</span>
+                    <span className="spec-label">วัสดุ</span>
                     <span className="spec-value">{selectedProduct.specs.material}</span>
                   </div>
                   <div className="spec-item">
-                    <span className="spec-label">Technique</span>
+                    <span className="spec-label">เทคนิคการผลิต</span>
                     <span className="spec-value">{selectedProduct.specs.craftsmanship}</span>
                   </div>
                 </div>
@@ -275,7 +395,7 @@ function App() {
                   className="btn-primary detail-add-btn"
                   onClick={() => addToCart(selectedProduct, detailQty)}
                 >
-                  Add to Cart • ฿{(selectedProduct.price * detailQty).toLocaleString()}
+                  เพิ่มลงตะกร้า • ฿{(selectedProduct.price * detailQty).toLocaleString()}
                 </button>
               </div>
             </div>
@@ -285,7 +405,7 @@ function App() {
           <section className="comments-section">
             <div className="comments-header">
               <div>
-                <h3>Customer Reviews & Comments</h3>
+                <h3>รีวิวและความคิดเห็นจากลูกค้า</h3>
                 <p className="comments-subtitle">ความคิดเห็นและรีวิวจากผู้สะสมงานสังคโลก ({currentComments.length})</p>
               </div>
               <div className="comments-summary-badge">
@@ -297,17 +417,17 @@ function App() {
 
             {/* Write a Comment Form */}
             <form className="glass comment-form" onSubmit={handleAddComment}>
-              <h4>Leave a Comment</h4>
+              <h4>เขียนความคิดเห็น</h4>
               <div className="comment-form-top">
                 <input
                   type="text"
-                  placeholder="ชื่อของคุณ (Your Name)"
+                  placeholder="ชื่อของคุณ"
                   value={newCommentAuthor}
                   onChange={e => setNewCommentAuthor(e.target.value)}
                   className="comment-input"
                 />
                 <div className="rating-select">
-                  <span>Rating:</span>
+                  <span>คะแนน:</span>
                   {[1, 2, 3, 4, 5].map(star => (
                     <button
                       type="button"
@@ -322,7 +442,7 @@ function App() {
               </div>
               <textarea
                 rows="3"
-                placeholder="เขียนความคิดเห็นเกี่ยวกับสินค้าชิ้นนี้... (Share your thoughts on this piece...)"
+                placeholder="เขียนความคิดเห็นเกี่ยวกับสินค้าชิ้นนี้..."
                 value={newCommentText}
                 onChange={e => setNewCommentText(e.target.value)}
                 className="comment-textarea"
@@ -330,7 +450,7 @@ function App() {
               ></textarea>
               <div className="comment-form-footer">
                 <button type="submit" className="btn-outline submit-comment-btn">
-                  Post Comment
+                  ส่งความคิดเห็น
                 </button>
               </div>
             </form>
@@ -349,7 +469,7 @@ function App() {
                         <span className="comment-date">{comment.date}</span>
                       </div>
                     </div>
-                    <div className="comment-stars" aria-label={`${comment.rating} out of 5 stars`}>
+                    <div className="comment-stars" aria-label={`${comment.rating} จาก 5 ดาว`}>
                       {'★'.repeat(comment.rating)}
                       <span className="muted-stars">{'★'.repeat(5 - comment.rating)}</span>
                     </div>
@@ -368,10 +488,10 @@ function App() {
               <div className="overlay"></div>
             </div>
             <div className="hero-content">
-              <h2 className="fade-in-up">The Legacy of Sukhothai</h2>
-              <p className="fade-in-up delay-1">Discover premium, handcrafted celadon ceramics honoring centuries of Thai artistry.</p>
+              <h2 className="fade-in-up">มรดกแห่งสุโขทัย</h2>
+              <p className="fade-in-up delay-1">สัมผัสเครื่องปั้นดินเผาสังคโลกเคลือบเซลาดอนงานฝีมือระดับพรีเมียม ที่สืบสานศิลปะไทยมากว่าหลายศตวรรษ</p>
               <button className="btn-primary fade-in-up delay-2" onClick={() => document.getElementById('products').scrollIntoView({ behavior: 'smooth' })}>
-                Explore Collection
+                ชมคอลเลกชันสินค้า
               </button>
             </div>
           </header>
@@ -379,7 +499,7 @@ function App() {
           {/* Product Grid */}
           <main id="products" className="products-section">
             <div className="section-header">
-              <h2>Curated Masterpieces</h2>
+              <h2>ผลงานหัตถศิลป์คัดสรร</h2>
               <div className="divider"></div>
             </div>
             <div className="grid">
@@ -391,7 +511,7 @@ function App() {
                 >
                   <div className="img-container">
                     <img src={product.image} alt={product.name} />
-                    <span className="view-detail-hint">View Details →</span>
+                    <span className="view-detail-hint">ดูรายละเอียด →</span>
                   </div>
                   <div className="product-info">
                     <h3>{product.name}</h3>
@@ -405,7 +525,7 @@ function App() {
                           addToCart(product);
                         }}
                       >
-                        Add to Cart
+                        เพิ่มลงตะกร้า
                       </button>
                     </div>
                   </div>
@@ -418,7 +538,7 @@ function App() {
 
       {/* Footer */}
       <footer className="glass footer">
-        <p>© 2026 Sangkhalok Sukhothai. All rights reserved.</p>
+        <p>© 2026 สังคโลกสุโขทัย สงวนลิขสิทธิ์</p>
       </footer>
 
       {/* Floating Mobile Cart Bar (Visible only on mobile when cart has items) */}
@@ -426,7 +546,7 @@ function App() {
         <div className="mobile-cart-bar glass" onClick={() => setIsCartOpen(true)}>
           <div className="mobile-cart-info">
             <span className="mobile-cart-badge">{cart.reduce((sum, item) => sum + item.quantity, 0)}</span>
-            <span className="mobile-cart-text">View Cart</span>
+            <span className="mobile-cart-text">ดูตะกร้าสินค้า</span>
           </div>
           <span className="mobile-cart-total">฿{cartTotal.toLocaleString()} →</span>
         </div>
@@ -437,20 +557,20 @@ function App() {
       <div className={`glass cart-drawer ${isCartOpen ? 'open' : ''}`}>
         <div className="drawer-handle" onClick={() => setIsCartOpen(false)}></div>
         <div className="cart-header">
-          <h2>Your Cart</h2>
+          <h2>ตะกร้าสินค้าของคุณ</h2>
           <button className="close-btn" onClick={() => setIsCartOpen(false)}>×</button>
         </div>
-        
+
         <div className="cart-body">
           {checkoutStatus === 'success' ? (
             <div className="success-message">
               <div className="check-circle">✓</div>
-              <h3>Order Placed Successfully!</h3>
-              <p>Thank you for preserving the heritage.</p>
+              <h3>สั่งซื้อสินค้าสำเร็จ!</h3>
+              <p>ขอบคุณที่ร่วมสืบสานมรดกภูมิปัญญาไทย</p>
             </div>
           ) : cart.length === 0 ? (
             <div className="empty-cart">
-              <p>Your cart is empty.</p>
+              <p>ยังไม่มีสินค้าในตะกร้า</p>
             </div>
           ) : (
             <div className="cart-items">
@@ -476,15 +596,15 @@ function App() {
         {cart.length > 0 && checkoutStatus !== 'success' && (
           <div className="cart-footer">
             <div className="total-row">
-              <span>Total</span>
+              <span>ยอดรวมทั้งหมด</span>
               <span className="total-price">฿{cartTotal.toLocaleString()}</span>
             </div>
-            <button 
+            <button
               className={`btn-primary checkout-btn ${checkoutStatus === 'processing' ? 'processing' : ''}`}
               onClick={handleCheckout}
               disabled={checkoutStatus === 'processing'}
             >
-              {checkoutStatus === 'processing' ? 'Processing...' : 'Checkout'}
+              {checkoutStatus === 'processing' ? 'กำลังดำเนินการ...' : 'ชำระเงิน'}
             </button>
           </div>
         )}
