@@ -111,7 +111,7 @@ const PRODUCTS = [
     price: 1500,
     image: "/1.jpg",
     specs: {
-      dimensions: "ทรงกลมรี มีฝาปิดทรงโดมและฐานกลม",
+      dimensions: "เส้นผ่านศูนย์กลาง 15 ซม. × สูง 20 ซม.",
       material: "ดินเผาเนื้อแกร่งสังคโลกและน้ำเคลือบธรรมชาติ",
       origin: "ศรีสัชนาลัย สุโขทัย",
       craftsmanship: "ปั้นมือและเขียนลายเครือเถาและดอกไม้ใต้เคลือบ"
@@ -135,7 +135,7 @@ const PRODUCTS = [
     price: 1500,
     image: "/2.jpg",
     specs: {
-      dimensions: "ทรงน้ำเต้า / ทรงกลมรี คอยาว ปากแคบ ฐานกลม",
+      dimensions: "เส้นผ่านศูนย์กลาง 10 ซม. × สูง 15 ซม.",
       material: "ดินเผาเนื้อแกร่งสังคโลกและน้ำเคลือบธรรมชาติ",
       origin: "ศรีสัชนาลัย สุโขทัย",
       craftsmanship: "ปั้นมือและเขียนลายก้านไม้เลื้อยและใบไม้ใต้เคลือบ"
@@ -159,7 +159,7 @@ const PRODUCTS = [
     price: 2500,
     image: "/3.jpg",
     specs: {
-      dimensions: "ทรงน้ำเต้า / ทรงกลมป้อม คอยาว ปากบาน ฐานกลม",
+      dimensions: "เส้นผ่านศูนย์กลาง 15 ซม. × สูง 35 ซม.",
       material: "ดินเผาเนื้อแกร่งสังคโลกและน้ำเคลือบธรรมชาติ",
       origin: "ศรีสัชนาลัย สุโขทัย",
       craftsmanship: "ปั้นมือและเขียนลายปลาใต้เคลือบ"
@@ -183,7 +183,7 @@ const PRODUCTS = [
     price: 2500,
     image: "/4.jpg",
     specs: {
-      dimensions: "ทรงหม้อกลมป้อม ฝาปิดทรงโดม หูจับ 2 ข้าง ฐานกลมเตี้ย",
+      dimensions: "เส้นผ่านศูนย์กลาง 12 ซม. × สูง 15 ซม.",
       material: "ดินเผาเนื้อแกร่งสังคโลกและน้ำเคลือบธรรมชาติ",
       origin: "ศรีสัชนาลัย สุโขทัย",
       craftsmanship: "ปั้นมือและเขียนลายปลา พืชน้ำ และดอกไม้ใต้เคลือบ"
@@ -207,7 +207,7 @@ const PRODUCTS = [
     price: 1000,
     image: "/5.jpg",
     specs: {
-      dimensions: "จานกลมปากกว้าง ก้นแบน ลักษณะตื้น",
+      dimensions: "เส้นผ่านศูนย์กลาง 12 ซม. × สูง 6 ซม.",
       material: "ดินเผาเนื้อแกร่งสังคโลกและน้ำเคลือบธรรมชาติ",
       origin: "ศรีสัชนาลัย สุโขทัย",
       craftsmanship: "ปั้นมือและเขียนลายปลาและพืชน้ำใต้เคลือบ"
@@ -367,7 +367,7 @@ function App() {
                 <h4>งานฝีมือและข้อมูลจำเพาะ</h4>
                 <div className="specs-grid">
                   <div className="spec-item">
-                    <span className="spec-label">ขนาด / รูปทรง</span>
+                    <span className="spec-label">ขนาด</span>
                     <span className="spec-value">{selectedProduct.specs.dimensions}</span>
                   </div>
                   <div className="spec-item">
